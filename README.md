@@ -1,3 +1,6 @@
+## 🌐 Live Website
+
+https://pink-paradise-smrithi.vercel.app
 # 💗 Pink Paradise – Online Shopping Website
 
 ## About the Project
