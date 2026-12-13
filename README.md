@@ -55,5 +55,5 @@ Pink Paradise is a modern online shopping website developed using React.js, Java
 https://github.com/Smrithi23757/Pink-Paradise
 
 ## Developer
-Smrithi
+Smrithi And Aashifa
 
