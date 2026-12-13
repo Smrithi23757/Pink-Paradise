@@ -595,3 +595,151 @@
   }
 }
 
+/* ==========================================
+   PINK PARADISE – CREATIVE BUTTON UPGRADE
+========================================== */
+
+/* Main buttons */
+button:not(nav button):not(.header button):not(.navbar button):not(:disabled) {
+  border-radius: 30px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* Primary action buttons */
+.primary-btn,
+.btn-primary,
+.shop-btn,
+.checkout-btn,
+button.add-to-cart,
+button.buy-now,
+button[type="submit"] {
+  background: linear-gradient(135deg, #f5a1c4, #d94f91) !important;
+  color: #ffffff !important;
+  border: 1px solid #e77eaa !important;
+  padding: 13px 24px;
+  border-radius: 30px;
+  font-weight: 800;
+  box-shadow: 0 6px 16px rgba(217, 79, 145, 0.22);
+}
+
+.primary-btn:hover,
+.btn-primary:hover,
+.shop-btn:hover,
+.checkout-btn:hover,
+button.add-to-cart:hover,
+button.buy-now:hover,
+button[type="submit"]:hover {
+  background: linear-gradient(135deg, #e96d9f, #bd3678) !important;
+  transform: translateY(-4px);
+  box-shadow: 0 11px 23px rgba(217, 79, 145, 0.32);
+}
+
+/* Secondary buttons */
+.secondary-btn,
+.btn-secondary {
+  background: #fff0f6 !important;
+  color: #c84380 !important;
+  border: 1.5px solid #ed9cbb !important;
+  padding: 11px 22px;
+  border-radius: 30px;
+}
+
+.secondary-btn:hover,
+.btn-secondary:hover {
+  background: #f8d0e1 !important;
+  transform: translateY(-3px);
+}
+
+/* Product card buttons */
+.product-card button {
+  border-radius: 25px;
+  padding: 10px 16px;
+  font-size: 13px;
+  font-weight: 800;
+  border: 1px solid #f3c2d6;
+  transition: all 0.3s ease;
+}
+
+.product-card button:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 6px 15px rgba(214, 79, 139, 0.18);
+}
+
+/* Wishlist button */
+.product-card .wishlist-btn {
+  background: #fff0f5 !important;
+  color: #d64f8b !important;
+  border: 1px solid #f3bdd2 !important;
+}
+
+.product-card .wishlist-btn:hover {
+  background: #f8d2e2 !important;
+  color: #b82e70 !important;
+}
+
+/* Delete and remove buttons */
+button.danger,
+.delete-btn,
+.remove-btn {
+  background: #fff0f1 !important;
+  color: #c74661 !important;
+  border: 1px solid #f1b9c4 !important;
+  border-radius: 25px;
+}
+
+button.danger:hover,
+.delete-btn:hover,
+.remove-btn:hover {
+  background: #f9d5dc !important;
+  transform: translateY(-2px);
+}
+
+/* Filter buttons */
+.filters button,
+.category-filters button {
+  border-radius: 25px;
+  padding: 10px 20px;
+  transition: all 0.25s ease;
+}
+
+.filters button.active,
+.category-filters button.active {
+  background: linear-gradient(135deg, #f09abc, #d64f8b);
+  color: white;
+  border-color: #d64f8b;
+  box-shadow: 0 5px 13px rgba(214, 79, 139, 0.2);
+}
+
+/* Navigation buttons */
+nav button,
+.header button,
+.navbar button {
+  background: transparent;
+  box-shadow: none;
+}
+
+/* Button click effect */
+button:active {
+  transform: scale(0.96);
+}
+
+/* Keyboard focus */
+button:focus-visible {
+  outline: 3px solid #f4a8c8;
+  outline-offset: 3px;
+}
+
+/* Small screen button spacing */
+@media (max-width: 600px) {
+  .primary-btn,
+  .btn-primary,
+  .shop-btn,
+  .checkout-btn {
+    padding: 11px 17px;
+    font-size: 12px;
+  }
+}
+
